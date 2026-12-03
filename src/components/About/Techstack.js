@@ -1,0 +1,3 @@
+import React from 'react';
+const groups=[['Frontend',['JavaScript','TypeScript','React','Next.js','Redux','Tailwind CSS','Material UI']],['Backend & data',['C# / ASP.NET','Node.js','Java','Python','SQL Server','PostgreSQL','MySQL','MongoDB','Firebase']],['Enterprise',['SAP BTP','ABAP RAP','SAP CAP','Fiori / UI5','OData']],['Tools & workflow',['Git','Postman','Docker','SignalR','ML.NET']]];
+export default function Techstack(){return <div className="expertise-grid">{groups.map(([title,items])=><article key={title} className="panel expertise-card"><h3>{title}</h3><div className="tags">{items.map(item=><span key={item}>{item}</span>)}</div></article>)}</div>}

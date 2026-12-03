@@ -1,0 +1,4 @@
+import React from 'react';
+import { FiDownload, FiExternalLink } from 'react-icons/fi';
+import pdf from '../../Assets/CV - ElonBytyqi.pdf';
+export default function ResumeNew(){return <section className="shell page-space"><span className="eyebrow">PROFILE / RESUME</span><h1 className="page-title">Curriculum vitae</h1><p className="lead-copy">My professional background, technical skills and education in one document.</p><div className="actions"><a className="action primary" href={pdf} download="Elon-Bytyqi-CV.pdf">Download CV <FiDownload/></a><a className="action secondary" href={pdf} target="_blank" rel="noreferrer">Open PDF <FiExternalLink/></a></div><div className="panel resume-view"><object data={pdf} type="application/pdf" aria-label="Elon Bytyqi CV"><p>PDF preview unavailable. <a href={pdf}>Open the CV</a>.</p></object></div></section>}
